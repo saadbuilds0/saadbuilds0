@@ -1,12 +1,12 @@
 <img src="https://raw.githubusercontent.com/saadbuilds0/saadbuilds0/main/assets/header.jpg" alt="Blue Reacher" width="100%" />
 
-# Saad Khan 💬
+# Saad Khan
 
-Founder of [Blue Reacher](https://bluereacher.com). We let sales teams send real iMessages straight from their CRM, so outreach lands as a blue bubble instead of a spam-filtered A2P SMS.
+Founder of [Blue Reacher](https://bluereacher.com), the iMessage platform for sales teams and AI agents. Each customer gets a dedicated blue-bubble line, run from a CRM or from code over the REST API or MCP server, with no A2P registration required.
 
 I'm not a developer by trade. I run the company, and most of what I build is internal tooling for efficiency: internal tools, dashboards, and automations that keep operations tight and moving fast. This account is where some of that ends up.
 
-Currently thinking about B2B outbound, messaging that actually gets replies, and how far you can push a small team with good systems.
+Currently thinking about messaging that actually gets replies, AI agents that talk to people over iMessage, and how far you can push a small team with good systems.
 
 ## Links
 
